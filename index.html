@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tu producto</title>
+  <meta name="description" content="Describí tu producto en una oración.">
+  <style>
+    :root { --fondo: #ffffff; --texto: #17202a; --suave: #f3f5f7; --acento: #1d4ed8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font: 1.05rem/1.6 system-ui, sans-serif; background: var(--fondo); color: var(--texto); }
+    section, footer { padding: 4rem 1.25rem; }
+    .caja { max-width: 60rem; margin: 0 auto; }
+    .centro { text-align: center; }
+    h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.15; margin-bottom: 1rem; }
+    h2 { font-size: 1.75rem; margin-bottom: 1.5rem; text-align: center; }
+    .boton { display: inline-block; margin-top: 1.75rem; padding: .9rem 1.75rem; border-radius: .5rem; background: var(--acento); color: #fff; font-weight: 600; text-decoration: none; }
+    .boton:hover { filter: brightness(1.1); }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+    .gris { background: var(--suave); }
+    .grilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+    .tarjeta { background: var(--fondo); border: 1px solid #dde2e7; border-radius: .75rem; padding: 1.5rem; }
+    details { border-bottom: 1px solid #dde2e7; padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    footer { text-align: center; font-size: .9rem; padding-block: 2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="centro">
+      <div class="caja">
+        <h1>El beneficio principal de tu producto</h1>
+        <p>Una oración que explique qué es y para quién es.</p>
+        <a class="boton" href="#contacto">Quiero saber más</a>
+      </div>
+    </section>
+
+    <section class="gris">
+      <div class="caja">
+        <h2>Qué vas a conseguir</h2>
+        <div class="grilla">
+          <article class="tarjeta"><h3>Beneficio uno</h3><p>Explicalo con un ejemplo concreto.</p></article>
+          <article class="tarjeta"><h3>Beneficio dos</h3><p>Explicalo con un ejemplo concreto.</p></article>
+          <article class="tarjeta"><h3>Beneficio tres</h3><p>Explicalo con un ejemplo concreto.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="caja">
+        <h2>Preguntas frecuentes</h2>
+        <details><summary>¿Cómo funciona?</summary><p>Escribí tu respuesta.</p></details>
+        <details><summary>¿Para quién es?</summary><p>Escribí tu respuesta.</p></details>
+      </div>
+    </section>
+
+    <section id="contacto" class="gris centro">
+      <div class="caja">
+        <h2>Empezá hoy</h2>
+        <p>Cambiá este botón por tu enlace de contacto o de compra.</p>
+        <a class="boton" href="#">Contactar</a>
+      </div>
+    </section>
+  </main>
+  <footer>Hecho con landing-simple</footer>
+</body>
+</html>
